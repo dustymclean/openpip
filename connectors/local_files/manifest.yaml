@@ -1,0 +1,8 @@
+id: local_files
+name: Local Files
+description: Read and inspect files in the OpenPip inbox/outbox workspace.
+auth:
+  type: none
+actions:
+  - list_inbox\n  - inspect_inbox_file\n
+triggers: []

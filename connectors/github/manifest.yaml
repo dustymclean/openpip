@@ -1,0 +1,8 @@
+id: github
+name: GitHub
+description: Create issues, inspect repos, and manage project workflows.
+auth:
+  type: none
+actions:
+  - create_issue\n  - list_repos\n
+triggers: []

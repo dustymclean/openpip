@@ -1,0 +1,22 @@
+id: public_safe_export
+name: Public Safe Export
+description: Create a customer-safe export that removes internal pricing/cost columns.
+rules:
+  remove_columns_containing:
+    - cost
+    - margin
+    - profit
+    - supplier
+    - distributor
+    - internal
+  keep_possible_columns:
+    - brand
+    - product_name
+    - sku
+    - description
+    - image_url
+    - retail_price
+    - sale_price
+    - category
+    - tags
+    - compatibility

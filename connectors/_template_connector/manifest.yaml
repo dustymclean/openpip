@@ -1,0 +1,8 @@
+id: template_connector
+name: Template Connector
+description: Copy this folder to create a new connector.
+auth:
+  type: api_key
+actions:
+  - example_action
+triggers: []

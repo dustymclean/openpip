@@ -1,0 +1,11 @@
+[project]
+name = "openpip-openclaw-skeleton"
+version = "0.1.0"
+description = "Local-first open-source AI coworker skeleton for OpenClaw"
+requires-python = ">=3.10"
+authors = [{ name = "Dusty McLean" }]
+license = { text = "AGPL-3.0-or-later" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

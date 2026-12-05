@@ -1,0 +1,8 @@
+id: pixies_pantry
+name: Pixie's Pantry
+description: Pixie's Pantry workflow connector for catalog, pricing, and public/private safety operations.
+auth:
+  type: none
+actions:
+  - private_public_rules\n
+triggers: []

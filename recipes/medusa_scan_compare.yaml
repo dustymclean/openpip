@@ -1,0 +1,9 @@
+id: medusa_scan_compare
+name: Medusa Scan Compare
+description: Compare a new Medusa scan against an older pricing/catalog file.
+steps:
+  - put old and new files into data/inbox
+  - run compare_tables with a stable key such as sku or product_url
+  - review added, removed, and shared CSV outputs
+  - run Pixie's Pantry public/private safety checks
+  - create owner summary report

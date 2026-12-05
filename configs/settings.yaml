@@ -1,0 +1,36 @@
+app:
+  name: OpenPip
+  mode: local
+  workspace_name: openpip
+  default_model: qwen2.5:3b
+  embedding_model: nomic-embed-text
+
+paths:
+  memory_file: memory/business_context.md
+  inbox_dir: data/inbox
+  outbox_dir: data/outbox
+  reports_dir: data/reports
+  logs_dir: data/logs
+  connectors_dir: connectors
+
+safety:
+  allow_shell_commands: false
+  allow_file_delete: false
+  require_backup_before_overwrite: true
+  public_output_must_exclude_internal_costs: true
+  dry_run_default: true
+  max_file_preview_chars: 12000
+
+connectors:
+  enabled:
+    - local_files
+    - pixies_pantry
+    - n8n_bridge
+    - mcp_bridge
+  disabled:
+    - discord
+    - telegram
+    - github
+    - gmail
+    - stripe
+    - woocommerce

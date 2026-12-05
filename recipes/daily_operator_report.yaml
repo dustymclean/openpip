@@ -1,0 +1,11 @@
+id: daily_operator_report
+name: Daily Operator Report
+description: A future cron/n8n recipe for daily local reporting.
+schedule: "7:05 AM America/Chicago"
+steps:
+  - scan inbox
+  - check latest files
+  - run configured comparisons
+  - write markdown report
+  - optionally send Telegram summary
+  - optionally send Discord owner alert

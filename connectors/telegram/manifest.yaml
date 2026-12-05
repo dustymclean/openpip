@@ -1,0 +1,8 @@
+id: telegram
+name: Telegram
+description: Receive commands and send summaries through a Telegram bot.
+auth:
+  type: none
+actions:
+  - send_message\n
+triggers: []

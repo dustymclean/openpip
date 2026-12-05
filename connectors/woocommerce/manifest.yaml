@@ -1,0 +1,8 @@
+id: woocommerce
+name: WooCommerce
+description: Read and update WooCommerce products through API credentials.
+auth:
+  type: none
+actions:
+  - list_products\n
+triggers: []

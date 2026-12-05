@@ -1,0 +1,8 @@
+id: mcp_bridge
+name: MCP Bridge
+description: Discover and call MCP tool servers later.
+auth:
+  type: none
+actions:
+  - list_servers\n
+triggers: []

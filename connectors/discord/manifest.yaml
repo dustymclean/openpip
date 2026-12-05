@@ -1,0 +1,8 @@
+id: discord
+name: Discord
+description: Send messages to Discord through webhooks.
+auth:
+  type: none
+actions:
+  - send_message\n
+triggers: []

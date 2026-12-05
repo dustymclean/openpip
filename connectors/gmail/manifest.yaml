@@ -1,0 +1,8 @@
+id: gmail
+name: Gmail
+description: Search, draft, and organize email with user-controlled auth.
+auth:
+  type: none
+actions:
+  - search_emails\n  - create_draft\n
+triggers: []
